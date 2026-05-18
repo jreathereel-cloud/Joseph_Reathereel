@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action=""method="">
+        <h1>Formulaire d'inscription</h1>
+
+        <!--le devoir de formulaire d'inscription-->
+    </form>
+</body>
+</html>
+
+    <!--Information personnelle-->
+<fieldset>
+       <legend>Information personnelle</legend>
+        <!--civilite-->
+        <P>
+            <label for="civilite">civilite</label>
+            <select id="civilite"name="civilite"required>
+                <option value="">--choisir--</option>
+                <option value="M">M.</option>
+                <option value="Mme">Mme</option>
+                <option value="Autre">Autre</option>
+            </select>
+       </P>
+       <p>
+             <!--Nom(texte, minimum 2 caracteres)-->
+            <label for="nom">Nom</label>
+            <input type="text"id="Nom"name="nom"minlenght="2"placeholder="votre nom"required>
+       </p>
+        <P>
+            <!--Prenom(texte, minimum 2 caracteres)-->
+            <label for="prenom">Prenom</label>
+            <input type="texte"id="prenom" name="prenom"minlenght="2" placeholder="votre prenom"required>
+        </P>
+        <P>
+            <!--date de naissance(date, maximum2008-01-01)-->
+            <label for="date_de_naissance">Date de naissance</label>
+            <input type="date"id="date_de_naissance"name="date_de_naissance" max="2008-01-01"required>
+        </P>
+</fieldset>
+
+    <!--coordonnees-->
+<fieldset>
+        <legend>Coordonnees</legend>
+
+        <p>
+           <label for="email">email</label> 
+           <input type="email"id="enail" name="email"placeholder="rentrez une adresse email"> 
+        </p>
+        <p>
+            <label for="tel">telephone</label>
+            <input type="tel"id="tel"name="telephone"pattern="+509[0-9]{8}"
+            title="format: +50912345678"placeholder="rentrez un numero">
+        </p>
+        <P>
+            <label for="ville">ville</label>
+            <input type="text"id="ville"name="ville"required>
+        </P>
+        <p>
+            <!--selectionner Haiti par defaut-->
+            <label for="pays">pays</label>
+           <select id="pays"name="pays"required>
+             <option value="ht"select>Haiti</option>
+             <option value="Br"select>Bresil</option>
+             <option value="fr"select>Francais</option>
+
+           </select>
+        </p>
+
+
+</fieldset>
+
+
+<fieldset>
+    <legend>Formation</legend>
+    
+    <P>
+        <label for="formation">formation</label>
+            <select name="Formation" id="formation" required>
+            <option value="">--choisir une classe de formation--</option>
+            <option value="HTML/CSS">HTML/CSS</option>
+            <option value="JS">JavaScript</option>
+            <option value="React">React</option>
+            <option value="Pack">Pack Complet</option>       
+        </select>
+   </P>
+   <P>Niveau actuel *</P>
+
+   <p>
+        <input type="radio"id="debutant"name="formation"value="debutant"required >
+        <label for="debutant">Debutant</label>
+   </p>
+
+   <P>        
+        <input type="radio"id="intermediaire"name="formation"value="intermediaire"required>
+        <label for="intermediaire">Intermediaire</label>
+   </P>
+   <p>
+        <input type="radio"id="avance"name="formation"value="avance" required> 
+        <label for="avance">Avance</label>
+   </p>
+  
+   <p>
+       <!--a partir d'aujourd'hui-->
+        <label for="date_de_debut">date de debut souhaitee</label>
+        <input type="date"id="date de debut"name="date de debut" min="2026-05-14" required>
+   </p>
+   
+   <P>
+        <label for="description">Motivation</label>
+        <textarea id="description" name="description" rows="10" maxlength="500" placeholder="Qu'est-ce qui vous motive?"></textarea>
+   </P>
+
+</fieldset>
+
+<fieldset>
+    <legend>Options</legend>
+
+    <P>Modalite *</P>
+    <P>
+        <input type="radio"id="presentiel"name="option"value="presentiel"
+        required>
+        <label for="option">Presentiel</label>
+    </P>
+
+    <P>
+        <input type="radio"id="en ligne"name="option"value="en ligne" required>
+        <label for="en_ligne">En ligne</label>
+    </P>
+
+    <P>
+        <input type="radio"id="hybride"name="option"value="hybride"required>
+        <label for="hybride">Hybride</label>
+    </P>
+    <P>Horaies preferes</P>
+    <P>
+        <input type="checkbox"id="matin"name="matin" >
+        <label for="matin">Matin</label>
+    </P>
+    <P>
+        <input type="checkbox"id="apres midi"name="apres midi">
+        <label for="apres_midi">Apres-midi</label>
+    </P>
+
+    <P>
+        <input type="checkbox"id="soir"name="soir">
+        <label for="soir">Soir</label>
+    </P>
+        <P>Recevoir la Newsletter</P>
+    <P>
+       <input type="checkbox"id="Newsletter" name="Newsletter"value="oui">
+       <label for="Newsletter">Recevoir la Newsletter</label> 
+    </P>
+
+    <legend>Validation</legend>
+    <!--accptation des conditions: Obligatoire-->
+    <P>
+       <input type="checkbox"id="cgu"name="cgu"value="accepter"required>
+       <label for="cgu">J'accepte les conditions generales.</label>
+    </P>
+
+    <!--Boutons-->
+    <p>
+        <Button type="soumettre">Valider monformulaire d'inscription</Button>
+        <button type="reset">Effacer</button>  
+    </p>
+        
+</fieldset>
